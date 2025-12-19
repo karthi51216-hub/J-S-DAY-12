@@ -1,0 +1,33 @@
+
+
+
+
+
+
+
+
+
+
+
+{
+  "students": [
+    { "name": "Karthi", "age": 25, "course": "Web Development" },
+    { "name": "Priya", "age": 22, "course": "UI Design" },
+    { "name": "Arun", "age": 24, "course": "Data Science" }
+  ],
+  "fruits": ["Apple", "Banana", "Mango", "Orange", "Grapes"],
+  "otherStudents": [
+    { "name": "Karthi", "age": 22, "course": "JS" },
+    { "name": "Arun", "age": 21, "course": "HTML" }
+  ],
+  "images": [
+    { "src": "https://picsum.photos/id/1015/300/200", "alt": "Mountain" },
+    { "src": "https://picsum.photos/id/1025/300/200", "alt": "Dog" },
+    { "src": "https://picsum.photos/id/1035/300/200", "alt": "Forest" }
+  ],
+  "comments": [
+    { "author": "Karthi", "text": "This is my first comment!" },
+    { "author": "Priya", "text": "Nice explanation, thanks." },
+    { "author": "Arun", "text": "Can you add more examples?" }
+  ]
+}
